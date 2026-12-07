@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:ncortex/lofi4-core.git",
-                    "reference": "6ab1b1ee8931ceb503c2faec17974fd0ce831708"
+                    "reference": "276817fc0c75b9dcf62c538c5d7bc9582379a13c"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/ncortex/lofi4-core/zipball/6ab1b1ee8931ceb503c2faec17974fd0ce831708",
-                    "reference": "6ab1b1ee8931ceb503c2faec17974fd0ce831708",
+                    "url": "https://api.github.com/repos/ncortex/lofi4-core/zipball/276817fc0c75b9dcf62c538c5d7bc9582379a13c",
+                    "reference": "276817fc0c75b9dcf62c538c5d7bc9582379a13c",
                     "shasum": ""
                 },
                 "require": {
@@ -52,7 +52,7 @@
                     "barryvdh/laravel-dompdf": "Exportar tablas a PDF",
                     "phpoffice/phpspreadsheet": "Importar extractos del banco en XLS/XLSX/ODS (módulo finance)"
                 },
-                "time": "2026-12-07T11:32:31+00:00",
+                "time": "2026-12-07T11:38:41+00:00",
                 "default-branch": true,
                 "type": "library",
                 "extra": {
@@ -124,7 +124,7 @@
                     "MIT"
                 ],
                 "description": "LoFi core: kernel, UI, auth, plugins y capacidades transversales",
-                "published-time": "2026-12-07T11:34:17+00:00"
+                "published-time": "2026-12-07T11:39:48+00:00"
             }
         ]
     }
