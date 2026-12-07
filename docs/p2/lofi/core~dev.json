@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:ncortex/lofi4-core.git",
-                    "reference": "a64da233fc6fce5ebd9414757f4cc2d9fc1e44a4"
+                    "reference": "3eaee389487bed598da427010dc067766aced8f8"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/ncortex/lofi4-core/zipball/a64da233fc6fce5ebd9414757f4cc2d9fc1e44a4",
-                    "reference": "a64da233fc6fce5ebd9414757f4cc2d9fc1e44a4",
+                    "url": "https://api.github.com/repos/ncortex/lofi4-core/zipball/3eaee389487bed598da427010dc067766aced8f8",
+                    "reference": "3eaee389487bed598da427010dc067766aced8f8",
                     "shasum": ""
                 },
                 "require": {
@@ -51,7 +51,7 @@
                 "suggest": {
                     "barryvdh/laravel-dompdf": "Exportar tablas a PDF"
                 },
-                "time": "2026-12-07T00:10:49+00:00",
+                "time": "2026-12-07T10:50:08+00:00",
                 "default-branch": true,
                 "type": "library",
                 "extra": {
@@ -121,7 +121,7 @@
                     "MIT"
                 ],
                 "description": "LoFi core: kernel, UI, auth, plugins y capacidades transversales",
-                "published-time": "2026-12-07T00:12:35+00:00"
+                "published-time": "2026-12-07T11:04:22+00:00"
             }
         ]
     }
