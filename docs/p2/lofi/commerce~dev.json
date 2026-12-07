@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:ncortex/lofi4-commerce.git",
-                    "reference": "1f23f2fdd558df326d573a1fe770b895f3a4afb8"
+                    "reference": "fd97fdeecaba9b3ace5668bddb1f2ccd33db7762"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/ncortex/lofi4-commerce/zipball/1f23f2fdd558df326d573a1fe770b895f3a4afb8",
-                    "reference": "1f23f2fdd558df326d573a1fe770b895f3a4afb8",
+                    "url": "https://api.github.com/repos/ncortex/lofi4-commerce/zipball/fd97fdeecaba9b3ace5668bddb1f2ccd33db7762",
+                    "reference": "fd97fdeecaba9b3ace5668bddb1f2ccd33db7762",
                     "shasum": ""
                 },
                 "require": {
@@ -28,7 +28,7 @@
                     "orchestra/testbench": "^10.0",
                     "phpunit/phpunit": "^11.0"
                 },
-                "time": "2026-10-11T16:43:22+00:00",
+                "time": "2026-12-07T11:25:14+00:00",
                 "default-branch": true,
                 "type": "library",
                 "extra": {
@@ -54,7 +54,7 @@
                     "MIT"
                 ],
                 "description": "LoFi Commerce: tienda y soporte al cliente",
-                "published-time": "2026-11-10T14:39:43+00:00"
+                "published-time": "2026-12-07T11:34:17+00:00"
             }
         ]
     }

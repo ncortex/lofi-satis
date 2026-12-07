@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:ncortex/lofi4-core.git",
-                    "reference": "3eaee389487bed598da427010dc067766aced8f8"
+                    "reference": "6ab1b1ee8931ceb503c2faec17974fd0ce831708"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/ncortex/lofi4-core/zipball/3eaee389487bed598da427010dc067766aced8f8",
-                    "reference": "3eaee389487bed598da427010dc067766aced8f8",
+                    "url": "https://api.github.com/repos/ncortex/lofi4-core/zipball/6ab1b1ee8931ceb503c2faec17974fd0ce831708",
+                    "reference": "6ab1b1ee8931ceb503c2faec17974fd0ce831708",
                     "shasum": ""
                 },
                 "require": {
@@ -49,9 +49,10 @@
                     "phpunit/phpunit": "^11.0"
                 },
                 "suggest": {
-                    "barryvdh/laravel-dompdf": "Exportar tablas a PDF"
+                    "barryvdh/laravel-dompdf": "Exportar tablas a PDF",
+                    "phpoffice/phpspreadsheet": "Importar extractos del banco en XLS/XLSX/ODS (módulo finance)"
                 },
-                "time": "2026-12-07T10:50:08+00:00",
+                "time": "2026-12-07T11:32:31+00:00",
                 "default-branch": true,
                 "type": "library",
                 "extra": {
@@ -73,6 +74,7 @@
                         "Lofi\\Cron\\": "modules/cron/src/",
                         "Lofi\\Cron\\Database\\Factories\\": "modules/cron/database/factories/",
                         "Lofi\\Cron\\Database\\Seeders\\": "modules/cron/database/seeders/",
+                        "Lofi\\Finance\\": "modules/finance/src/",
                         "Lofi\\Geo\\": "modules/geo/src/",
                         "Lofi\\Geo\\Database\\Factories\\": "modules/geo/database/factories/",
                         "Lofi\\Geo\\Database\\Seeders\\": "modules/geo/database/seeders/",
@@ -105,6 +107,7 @@
                         "Lofi\\Audit\\Tests\\": "modules/audit/tests/",
                         "Lofi\\Auth\\Tests\\": "modules/auth/tests/",
                         "Lofi\\Cron\\Tests\\": "modules/cron/tests/",
+                        "Lofi\\Finance\\Tests\\": "modules/finance/tests/",
                         "Lofi\\Geo\\Tests\\": "modules/geo/tests/",
                         "Lofi\\Installer\\Tests\\": "modules/installer/tests/",
                         "Lofi\\Kernel\\Tests\\": "modules/kernel/tests/",
@@ -121,7 +124,7 @@
                     "MIT"
                 ],
                 "description": "LoFi core: kernel, UI, auth, plugins y capacidades transversales",
-                "published-time": "2026-12-07T11:04:22+00:00"
+                "published-time": "2026-12-07T11:34:17+00:00"
             }
         ]
     }
