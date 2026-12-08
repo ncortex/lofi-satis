@@ -2491,6 +2491,59 @@
                 ],
                 "description": "LoFi AI: agentes, LLM y crawling",
                 "published-time": "2026-12-07T11:39:48+00:00"
+            },
+            {
+                "name": "lofi/ai",
+                "version": "v4.4.2",
+                "version_normalized": "4.4.2.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:ncortex/lofi4-ai.git",
+                    "reference": "2a05e6d554dc5eba96e946700d1eec80f565ab9e"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/ncortex/lofi4-ai/zipball/2a05e6d554dc5eba96e946700d1eec80f565ab9e",
+                    "reference": "2a05e6d554dc5eba96e946700d1eec80f565ab9e",
+                    "shasum": ""
+                },
+                "require": {
+                    "illuminate/database": "^12.0",
+                    "illuminate/http": "^12.0",
+                    "illuminate/queue": "^12.0",
+                    "illuminate/support": "^12.0",
+                    "laravel/ai": "^0.1",
+                    "lofi/core": "^4.0",
+                    "php": "^8.4"
+                },
+                "require-dev": {
+                    "orchestra/testbench": "^10.0",
+                    "phpunit/phpunit": "^11.0"
+                },
+                "time": "2026-12-07T11:26:25+00:00",
+                "type": "library",
+                "extra": {
+                    "branch-alias": {
+                        "dev-main": "4.0.x-dev"
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Lofi\\AI\\": "modules/ai/src/",
+                        "Lofi\\Crawler\\": "modules/crawler/src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Lofi\\AI\\Tests\\": "modules/ai/tests/",
+                        "Lofi\\Crawler\\Tests\\": "modules/crawler/tests/"
+                    }
+                },
+                "license": [
+                    "MIT"
+                ],
+                "description": "LoFi AI: agentes, LLM y crawling",
+                "published-time": "2026-12-08T09:10:56+00:00"
             }
         ]
     }

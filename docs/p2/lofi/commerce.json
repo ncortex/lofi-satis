@@ -2538,6 +2538,60 @@
                 ],
                 "description": "LoFi Commerce: tienda y soporte al cliente",
                 "published-time": "2026-12-07T11:39:48+00:00"
+            },
+            {
+                "name": "lofi/commerce",
+                "version": "v4.4.2",
+                "version_normalized": "4.4.2.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:ncortex/lofi4-commerce.git",
+                    "reference": "fd97fdeecaba9b3ace5668bddb1f2ccd33db7762"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/ncortex/lofi4-commerce/zipball/fd97fdeecaba9b3ace5668bddb1f2ccd33db7762",
+                    "reference": "fd97fdeecaba9b3ace5668bddb1f2ccd33db7762",
+                    "shasum": ""
+                },
+                "require": {
+                    "illuminate/database": "^12.0",
+                    "illuminate/support": "^12.0",
+                    "illuminate/view": "^12.0",
+                    "laravel/framework": "^12.0",
+                    "lofi/core": "^4.0",
+                    "php": "^8.2"
+                },
+                "require-dev": {
+                    "orchestra/testbench": "^10.0",
+                    "phpunit/phpunit": "^11.0"
+                },
+                "time": "2026-12-07T11:25:14+00:00",
+                "type": "library",
+                "extra": {
+                    "branch-alias": {
+                        "dev-main": "4.0.x-dev"
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Lofi\\Ecommerce\\": "modules/ecommerce/src/",
+                        "Lofi\\Ecommerce\\Database\\Factories\\": "modules/ecommerce/database/factories/",
+                        "Lofi\\Support\\": "modules/support/src/",
+                        "Lofi\\Support\\Database\\Factories\\": "modules/support/database/factories/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Lofi\\Ecommerce\\Tests\\": "modules/ecommerce/tests/",
+                        "Lofi\\Support\\Tests\\": "modules/support/tests/"
+                    }
+                },
+                "license": [
+                    "MIT"
+                ],
+                "description": "LoFi Commerce: tienda y soporte al cliente",
+                "published-time": "2026-12-08T09:10:56+00:00"
             }
         ]
     }
