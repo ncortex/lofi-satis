@@ -1,8 +1,8 @@
 {
     "packages": [],
     "includes": {
-        "include/all$7ba34e00498648b880460aff8d915cc52c276e2a.json": {
-            "sha1": "7ba34e00498648b880460aff8d915cc52c276e2a"
+        "include/all$cbc16447762d7d76106eaf582da60dad18aad109.json": {
+            "sha1": "cbc16447762d7d76106eaf582da60dad18aad109"
         }
     },
     "metadata-url": "/lofi-satis/p2/%package%.json",
